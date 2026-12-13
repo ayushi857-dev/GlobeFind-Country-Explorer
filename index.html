@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Country Lookup</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>Country Lookup</h1>
+    <p class="sub">Search any country to see its capital, population and flag.</p>
+    <div class="search"><input id="q" placeholder="Search a country, e.g. India" autocomplete="off" /></div>
+    <div class="chips">
+      <button data-q="india">India</button>
+      <button data-q="japan">Japan</button>
+      <button data-q="brazil">Brazil</button>
+      <button data-q="kenya">Kenya</button>
+      <button data-q="canada">Canada</button>
+    </div>
+    <section class="grid" id="grid"></section>
+    <div class="msg" id="msg"></div>
+  </main>
+
+  <div class="modal" id="modal">
+    <div class="mcard">
+      <img id="mflag" alt="" />
+      <div class="mbody">
+        <h2 id="mname"></h2>
+        <dl id="mdl"></dl>
+        <button class="close" id="mclose">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
